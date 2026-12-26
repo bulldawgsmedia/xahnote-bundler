@@ -1,0 +1,10 @@
+{
+  "name": "xahnote-bundler",
+  "version": "1.0.0",
+  "description": "A small Xahau Hook that lets your own XahNote saves past your other Hooks, so many notes save with one approval.",
+  "type": "module",
+  "scripts": {
+    "build": "wat2wasm xahnote-bundler.wat -o xahnote-bundler.wasm",
+    "test": "node test/bundler.test.mjs"
+  }
+}
